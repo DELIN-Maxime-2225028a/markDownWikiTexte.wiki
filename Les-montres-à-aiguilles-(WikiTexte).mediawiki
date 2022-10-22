@@ -1,4 +1,12 @@
-Bienvenue sur le Wiki de ce répertoire ! Le sujet : "Les montres (à aiguilles)". <br>
+= Bienvenue sur le Wiki de ce répertoire ! Le sujet : "Les montres (à aiguilles)". = 
+
+== Histoire des montres ==
+
+===Test3===
+====Test4====
+
+== Fonctionnement basique ==
+
 ''Test''
 '''Test'''
 
