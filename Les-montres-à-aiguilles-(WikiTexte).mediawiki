@@ -1,13 +1,34 @@
-== Bienvenue sur le Wiki de ce répertoire ! Le sujet : "Les montres analogiques". == 
-Dans le domaine des montres, il existe plusieurs grandes catégories : analogique et numérique qui ont chacune leur sous catégories. Cette page est dédiée aux montres analogiques. <br>
-----
-{{Souligner|Définition d’une montre analogique :}}<br>
-Une montre est considérée comme une "analogique "en horlogerie dès lors qu’elle indique l’heure à l’aide du déplacement des aiguilles sur un cadran. Le cadran est généralement habillé de chiffres et d’indexes, ce qui permet à l’utilisateur de lire l’heure sur sa montre aisément. <br>
-----
-== Histoire des montres ==
+Bienvenue sur le Wiki de ce répertoire ! Le sujet : "Les montres analogiques".
 
-===Test3===
-====Test4====
+Dans le domaine des montres, il existe plusieurs grandes catégories : analogique et numérique qui ont chacune leur sous catégories. Cette page est dédiée aux montres analogiques.
+
+----
+<u>Définition d’une montre analogique :</u><br>
+Une montre est considérée comme une "analogique "en horlogerie dès lors qu’elle indique l’heure à l’aide du déplacement des aiguilles sur un cadran. Le cadran est généralement habillé de chiffres et d’indexes, ce qui permet à l’utilisateur de lire l’heure sur sa montre aisément. 
+
+----
+==Histoire des montres==
+L’invention des premières montres n’est pas attribuée qu’à une seule personne. En effet, les montres dérivant des horloges, la limite entre qu’est-ce qu’une horloge et qu’est-ce qu’une montre est très floue. De ce fait il est impossible de réellement déterminer quand et par qui les montres ont été inventées exactement. De plus, dans les débuts de la montre, il existait déjà plusieurs types avec des mécanismes et modes de fonctionnement différents. On peut cependant affirmer que les premières montres sont nées vers la fin du '''XVe siècle'''. 
+
+===La montre Pomander (1505) ===
+L’invention des premières montres est souvent attribuée à un horloger de Nuremberg allemand ''Peter Henlein'', qui concevait de très petites horloges début '''XVIe siècle''', pour la création de l’œuf de Nuremberg. Mais contrairement aux croyances, Henlein n’est pas l’inventeur de ces montres ovales de la deuxième moitié du '''XVIe siècle''' puisque les premiers modèles sont apparus vers '''1550''' donc après sa mort en '''1542'''. Il a cependant construit de petites horloges sous la forme de hautes boites cylindrique et de petites sphères en forme de pomander (diffuseurs de parfum de l’époque), aussi appelées « Montres Pomander ». Ces montres pouvant être portées autour du cou sont considérées comme les premières au monde, un fait qu’il est cependant difficile de prouver.
+
+===L’œuf de Nuremberg (~1550) ===
+L’un des premiers modèles de montre de l’histoire. La boite de ces montres a longtemps eu une forme ovale ce qui lui donna le surnom de « Œuf de Nuremberg ». Mais l’origine du surnom vient aussi du babillage de ''« Ührlein »'' (« petite horloge » en français) qui devient ''« Eierlein »'' (« Ei(er) » signifiant « œuf(s) » en français). C’est l’ancêtre des montres de gousset : le boitier sera aplati et rendu plus fin au fil du temps jusqu’à donner naissance aux montres à gousset.
+
+===Les montres de gousset ===
+Aussi connu sous le nom de « montre à gousset » ou « montre de poche », c’est le modèle de montre le plus répandu jusqu'au début du '''XXe siècle'''. Il en existe deux types : les montres de poche à face ouverte et les montres de poche chasseur (protégées par un couvercle circulaire en métal). Ce modèle n’a pas de date d’invention précise car il est l’évolution progressive du modèle de l’œuf de Nuremberg.
+
+===Les Montres-bracelets (ou bracelets-montres) ===
+Les premières montres-bracelets seraient apparues au '''XVIIIe siècle'''. En effet en '''1722''' un artisan parisien aurait fabriqué des montres-bracelets puis en '''1790''', ''Jacquet-Droz'' vend des montres-bracelets à Genève. Ce modèle fut très apprécié des nobles qui pouvaient ainsi les faire orner. Il fut aussi catalyseur dans le développement des montres en tant que bijoux avec une utilité :  les horlogers de l'époque proposaient, pour la clientèle féminine, des montres-pendentifs, et certains horlogers ont même réussi au '''XIXe siècle''' à miniaturiser le mouvement et le boîtier et à ainsi créer une montre-bague.
+
+===Évolution rapide ===
+À partir de la moitié du '''XIXe siècle''', la montre va rapidement progresser, notamment avec la première production industrielle de montres vers '''1850'''. Les montres vont aussi très vite évoluer durant le '''XXe siècle''' avec par exemple :<br>
+* L’apparition de montres étanches en '''1927'''
+* La conception des premières montres-bracelets électriques en '''1952'''
+* La création de la première montre à quartz du monde en '''1967'''
+* Le développement de la première montre-bracelet radioélectrique qui reçoit les signaux radio d’un émetteur radio qui émet continuellement l’heure en '''1990'''
+
 
 == Fonctionnement basique ==
 
