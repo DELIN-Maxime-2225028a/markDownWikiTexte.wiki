@@ -5,7 +5,8 @@ Bienvenue sur le Wiki de ce répertoire ! Le sujet : "Les montres analogiques".
 Dans le domaine des montres, il existe plusieurs grandes catégories : analogique et numérique qui ont chacune leur sous catégories. Cette page est dédiée aux montres analogiques.
 
 ----
-<u>Définition d’une montre analogique :</u><br>
+<u>Définition d’une montre analogique :</u>
+
 Une montre est considérée comme une "analogique "en horlogerie dès lors qu’elle indique l’heure à l’aide du déplacement des aiguilles sur un cadran. Le cadran est généralement habillé de chiffres et d’indexes, ce qui permet à l’utilisateur de lire l’heure sur sa montre aisément. 
 
 ----
@@ -25,7 +26,8 @@ Aussi connu sous le nom de « montre à gousset » ou « montre de poche », c�
 Les premières montres-bracelets seraient apparues au '''XVIIIe siècle'''. En effet en '''1722''' un artisan parisien aurait fabriqué des montres-bracelets puis en '''1790''', ''Jacquet-Droz'' vend des montres-bracelets à Genève. Ce modèle fut très apprécié des nobles qui pouvaient ainsi les faire orner. Il fut aussi catalyseur dans le développement des montres en tant que bijoux avec une utilité :  les horlogers de l'époque proposaient, pour la clientèle féminine, des montres-pendentifs, et certains horlogers ont même réussi au '''XIXe siècle''' à miniaturiser le mouvement et le boîtier et à ainsi créer une montre-bague.
 
 ===Évolution rapide ===
-À partir de la moitié du '''XIXe siècle''', la montre va rapidement progresser, notamment avec la première production industrielle de montres vers '''1850'''. Les montres vont aussi très vite évoluer durant le '''XXe siècle''' avec par exemple :<br>
+À partir de la moitié du '''XIXe siècle''', la montre va rapidement progresser, notamment avec la première production industrielle de montres vers '''1850'''. Les montres vont aussi très vite évoluer durant le '''XXe siècle''' avec par exemple :
+
 * L’apparition de montres étanches en '''1927'''
 * La conception des premières montres-bracelets électriques en '''1952'''
 * La création de la première montre à quartz du monde en '''1967'''
@@ -33,7 +35,8 @@ Les premières montres-bracelets seraient apparues au '''XVIIIe siècle'''. En e
 
 
 == Fonctionnement basique ==
+Le fonctionnement d'une montre à aiguilles est simple, il consiste à faire bouger des aiguilles à un certain rythme que l'utilisateur va pouvoir interprêter pour connaître l'heure qu'il est. Une montre se compose de plusieurs aiguilles (2 à 3 selon les modèles) qui indiquent les heures, les minutes et pour certaines montres les secondes. Ces aiguilles sont placées au centre du cadran et tournent dans le sens des aiguilles d'une montre (de gauche à droite) grâce à un mouvement mécanique.
 
-''Test''
-'''Test'''
+Les montres sont aussi équipées d'un remontoir qui sert à entretenir les engrenages permettant le déplacement des aiguilles et éviter que l'huile contenue dans le mécanisme ne se fige. La 3ème aiguille contenue dans certains modèles de montres peut être située avec les aiguilles des heures et des minutes ou bien dans un compartiment à part généralement en bas du cadran. Il faut également noter que certaines montres possèdent une 4ème aiguille qui indique le fuseau horaire.
 
+De nos jours, les montres sont automatiques c'est à dire qu'elles se remontent avec les mouvements du poignet. Il existe également des montres au format 24 heures, elles possèdent un cadran de 24 heures.
