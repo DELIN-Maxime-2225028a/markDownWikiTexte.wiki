@@ -1,4 +1,4 @@
- * L'outil pour ajouter des images ne marche pas donc impossible d'en mettre. *
+ * L'outil pour ajouter des images ne fonctionne pas donc impossible pour nous d'en mettre. *
 
 Bienvenue sur le Wiki de ce répertoire ! Le sujet : "Les montres analogiques".
 
