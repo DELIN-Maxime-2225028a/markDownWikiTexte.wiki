@@ -1,5 +1,9 @@
-= Bienvenue sur le Wiki de ce répertoire ! Le sujet : "Les montres analogiques". = 
-
+== Bienvenue sur le Wiki de ce répertoire ! Le sujet : "Les montres analogiques". == 
+Dans le domaine des montres, il existe plusieurs grandes catégories : analogique et numérique qui ont chacune leur sous catégories. Cette page est dédiée aux montres analogiques. <br>
+----
+{{Souligner|Définition d’une montre analogique :}}<br>
+Une montre est considérée comme une "analogique "en horlogerie dès lors qu’elle indique l’heure à l’aide du déplacement des aiguilles sur un cadran. Le cadran est généralement habillé de chiffres et d’indexes, ce qui permet à l’utilisateur de lire l’heure sur sa montre aisément. <br>
+----
 == Histoire des montres ==
 
 ===Test3===
