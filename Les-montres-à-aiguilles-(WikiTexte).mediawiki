@@ -1,3 +1,5 @@
+ * L'outil pour ajouter des images ne marche pas donc impossible d'en mettre. *
+
 Bienvenue sur le Wiki de ce répertoire ! Le sujet : "Les montres analogiques".
 
 Dans le domaine des montres, il existe plusieurs grandes catégories : analogique et numérique qui ont chacune leur sous catégories. Cette page est dédiée aux montres analogiques.
