@@ -33,7 +33,7 @@ Les premières montres-bracelets seraient apparues au '''XVIIIe siècle'''. En e
 * La création de la première montre à quartz du monde en '''1967'''
 * Le développement de la première montre-bracelet radioélectrique qui reçoit les signaux radio d’un émetteur radio qui émet continuellement l’heure en '''1990'''
 
-
+----
 == Fonctionnement basique ==
 Le fonctionnement d'une montre à aiguilles est simple, il consiste à faire bouger des aiguilles à un certain rythme que l'utilisateur va pouvoir interprêter pour connaître l'heure qu'il est. Une montre se compose de plusieurs aiguilles (2 à 3 selon les modèles) qui indiquent les heures, les minutes et pour certaines montres les secondes. Ces aiguilles sont placées au centre du cadran et tournent dans le sens des aiguilles d'une montre (de gauche à droite) grâce à un mouvement mécanique.
 
